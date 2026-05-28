@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-montserrat: "Montserrat", sans-serif;
+
+  --color-novis-blue-dark: #071D47;
+  --color-novis-blue: #0D2F72;
+  --color-novis-blue-royal: #142FA0;
+  --color-novis-blue-vivid: #0F66D4;
+  --color-novis-orange-burnt: #CD5C0B;
+  --color-novis-orange: #ED7927;
+  --color-novis-orange-light: #FF984E;
+  --color-novis-orange-dark: #AC2902;
+  --color-novis-gold: #B89740;
+  --color-novis-gold-dark: #C9A84C;
+  --color-novis-green: #27AE60;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+}
+
+/* Animations customisées */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Scrollbar premium customisée */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #071D47;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #142FA0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ED7927;
+}

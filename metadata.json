@@ -1,0 +1,6 @@
+{
+  "name": "Novis Holding Cameroun",
+  "description": "Site institutionnel officiel de la holding d'investissement Novis Holding Cameroun SARL, basée à Yaoundé-Bastos, derrière l'Ambassade de Chine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
